@@ -1,0 +1,32 @@
+nav {
+  display: flex;
+  flex-direction: row;
+  width: 100%;
+  height: 10vh;
+  position: absolute;
+}
+.navSection1,
+.navSection2 {
+  display: flex;
+  width: 50%;
+  align-items: center;
+}
+.navSection1 {
+  padding-left: 10%;
+}
+.navSection2 {
+  display: flex;
+  flex-direction: row;
+  justify-content: right;
+  padding-right: 10%;
+  gap: 10%;
+}
+.logo {
+  height: 80%;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
